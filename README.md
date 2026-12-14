@@ -16,3 +16,9 @@ Open `http://localhost:3000` to view the site.
 ```bash
 npm run build
 ```
+
+## GitHub Pages
+
+The `main` branch is deployed to GitHub Pages by `.github/workflows/deploy.yml`.
+The workflow builds the static site and publishes it at
+`https://muhammedbasithwork-coder.github.io/portfolio/`.

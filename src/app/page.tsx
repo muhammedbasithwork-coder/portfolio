@@ -1,3 +1,5 @@
+const basePath = process.env.GITHUB_PAGES === "true" ? "/portfolio" : "";
+
 export default function Home() {
   return (
     <main>
@@ -35,7 +37,7 @@ export default function Home() {
             >
               Get in touch
             </a>
-            <a className="button secondary" href="/Muhammed_Basith_CV.tex" download>
+            <a className="button secondary" href={`${basePath}/Muhammed_Basith_CV.tex`} download>
               Download CV
             </a>
           </div>
@@ -78,7 +80,7 @@ export default function Home() {
               </p>
               <div className="paper-meta">
                 <span>Computers in Biology and Medicine · 2026</span>
-                <a href="/papers/SC-MSDNet_Spatial-consistent_multi-view_self-distillation_for_retinal_OCT_classification.pdf" target="_blank" rel="noreferrer">
+                <a href={`${basePath}/papers/SC-MSDNet_Spatial-consistent_multi-view_self-distillation_for_retinal_OCT_classification.pdf`} target="_blank" rel="noreferrer">
                   Read paper <b>↗</b>
                 </a>
               </div>
@@ -102,7 +104,7 @@ export default function Home() {
               </p>
               <div className="paper-meta">
                 <span>Lin. University College · 2026</span>
-                <a href="/papers/Spherical_Tensor_Harmonic_Moments_for_Rotation.pdf" target="_blank" rel="noreferrer">
+                <a href={`${basePath}/papers/Spherical_Tensor_Harmonic_Moments_for_Rotation.pdf`} target="_blank" rel="noreferrer">
                   Read paper <b>↗</b>
                 </a>
               </div>
@@ -125,7 +127,7 @@ export default function Home() {
               </p>
               <div className="paper-meta">
                 <span>Citation Network Study · 2026</span>
-                <a href="/papers/Reliability-Aware_and_Explainability-Driven.pdf" target="_blank" rel="noreferrer">
+                <a href={`${basePath}/papers/Reliability-Aware_and_Explainability-Driven.pdf`} target="_blank" rel="noreferrer">
                   Read paper <b>↗</b>
                 </a>
               </div>
@@ -148,7 +150,7 @@ export default function Home() {
               </p>
               <div className="paper-meta">
                 <span>Biomedical Rehabilitation · 2026</span>
-                <a href="/papers/Multimodal_Foundation_Models_and_IoT.pdf" target="_blank" rel="noreferrer">
+                <a href={`${basePath}/papers/Multimodal_Foundation_Models_and_IoT.pdf`} target="_blank" rel="noreferrer">
                   Read paper <b>↗</b>
                 </a>
               </div>
@@ -241,7 +243,7 @@ export default function Home() {
               <span>SQL</span>
               <span>Git</span>
             </div>
-            <a className="cv-download" href="/Muhammed_Basith_CV.tex" download>
+            <a className="cv-download" href={`${basePath}/Muhammed_Basith_CV.tex`} download>
               Download full CV <b>↓</b>
             </a>
           </article>
