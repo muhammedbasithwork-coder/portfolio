@@ -286,6 +286,14 @@ export default function Home() {
         <a href="mailto:muhammedbasithwork@gmail.com">
           muhammedbasithwork@gmail.com <span>↗</span>
         </a>
+        <a
+          className="linkedin-link"
+          href="https://www.linkedin.com/in/muhammed-basith-7bb86a373"
+          target="_blank"
+          rel="noreferrer"
+        >
+          LinkedIn profile <span>↗</span>
+        </a>
         <div className="footer-bottom">
           <span>© 2026 Muhammed Basith</span>
           <span>Computer Vision &amp; Biomedical AI</span>

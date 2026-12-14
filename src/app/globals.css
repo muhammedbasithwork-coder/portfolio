@@ -530,6 +530,17 @@ footer > a {
   font-size: clamp(18px, 2.3vw, 28px);
 }
 
+.linkedin-link {
+  display: flex;
+  width: fit-content;
+  margin: 20px auto 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
 .footer-bottom {
   margin-top: 78px;
   padding-top: 22px;
