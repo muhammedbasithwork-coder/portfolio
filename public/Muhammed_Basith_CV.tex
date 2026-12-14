@@ -1,0 +1,236 @@
+%-------------------------
+% ATS-Friendly Resume - Muhammed Basith
+% Compatible with Overleaf (pdflatex)
+%-------------------------
+
+\documentclass[letterpaper,10.5pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{multicol}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-.55in}
+\addtolength{\textheight}{1.1in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% ATS-parseable PDF
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Muhammed Basith} \\ \vspace{4pt}
+    \small Abu Dhabi, UAE $|$
+    \href{tel:+971568133130}{+971 56 813 3130} $|$
+    \href{mailto:muhammedbasithwork@gmail.com}{muhammedbasithwork@gmail.com}
+\end{center}
+
+%-----------PROFESSIONAL SUMMARY-----------
+\section{Professional Summary}
+\small{
+Computer Science graduate with a track record of independent research, field operations, and full-stack software development. Co-authored three peer-reviewed research papers in deep learning and graph neural networks. Demonstrated ability to identify operational bottlenecks and build practical solutions under real-world constraints --- from constructing geospatial coordination tools for field teams to designing and training machine learning models from scratch.
+}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Lincoln University College}{Abu Dhabi, UAE}
+      {Bachelor of Science in Computer Science}{Sep. 2022 -- 2025}
+    \resumeSubheading
+      {The Model Private School}{Abu Dhabi, UAE}
+      {High School Certificate -- Commerce Stream}{Graduated 2022}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Work Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Field Survey Officer -- Team Lead}{Abu Dhabi, UAE}
+      {Symmetry Research Consultants $|$ Client: Dubai Holdings \textnormal{\small{(Part-Time, Contract)}}}{2024 -- 2025}
+      \resumeItemListStart
+        \resumeItem{Led a team of field officers conducting POS terminal audits across retail outlets on behalf of Dubai Holdings, covering gift card validation testing and Merchant ID (MID) collection.}
+        \resumeItem{Supervised colleagues in operating POS machines, verified testing procedures, and served as the primary escalation point for technical and access issues at merchant locations.}
+        \resumeItem{Reorganized an unstructured raw dataset of store assignments into a clear per-person schedule, improving daily throughput and eliminating coverage overlaps.}
+        \resumeItem{Resolved merchant access issues by visiting stores directly, communicating the project mandate, and securing cooperation at locations that had previously denied team entry.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Field Survey Officer -- Municipal Inspection}{Abu Dhabi, UAE}
+      {Symmetry Research Consultants $|$ Client: Abu Dhabi Municipality \textnormal{\small{(Part-Time, Contract)}}}{2023 -- 2024}
+      \resumeItemListStart
+        \resumeItem{Conducted on-site inspections of designated municipal locations across Abu Dhabi, including Al Dhafra, Al Ain, Sila, and surrounding regions, capturing photographic documentation and submitting structured field reports.}
+        \resumeItem{Identified a critical bottleneck on day one: the provided site list contained only raw latitude and longitude values in Excel with no navigable links, causing the team to fall behind schedule.}
+        \resumeItem{Resolved this by converting all coordinates into pinned Google Maps locations and publishing a shared link for the entire team, enabling efficient field navigation from day two onward.}
+        \resumeItem{Improved operations further on day three by splitting locations into separate group-specific map links, preventing duplicate visits and ensuring each site was assigned to one officer only.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Billing and Invoice Processing Assistant}{Abu Dhabi, UAE}
+      {Elixir Group of Companies \textnormal{\small{(Part-Time, Contract)}}}{2023}
+      \resumeItemListStart
+        \resumeItem{Processed and verified tax invoices across multiple client accounts, maintained organized digital records, and prepared consolidated summary reports for management review.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Sales Associate}{Abu Dhabi, UAE}
+      {THREADS \textnormal{\small{(Part-Time)}}}{2022}
+      \resumeItemListStart
+        \resumeItem{Delivered tailored product recommendations and processed point-of-sale transactions, consistently supporting daily sales targets and maintaining store presentation standards.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------RESEARCH PUBLICATIONS-----------
+
+\section{Research Publications}
+
+  \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{SC-MSDNet: Spatial-Consistent Multi-View Self-Distillation...}}{%
+        \parbox[t]{6.5cm}{\raggedleft \small (Computers in Biology and Medicine, Elsevier – Q1)}%
+      }
+      \resumeItemListStart
+        \resumeItem{\textit{Mubassir Javad Mujeeb, \textbf{Muhammed Basith}} -- Lincoln University College, Malaysia}
+        \resumeItem{Introduced a novel deep learning framework embedding spatial coherence as an explicit optimization constraint for retinal OCT image classification, removing reliance on post-hoc visualization.}
+        \resumeItem{SC-MSDNet partitions convolutional features into horizontal bands and enforces cross-view consistency across original, contrast-enhanced, and frequency-transformed inputs using $L_{SC}$ and $L_{MV}$ loss components.}
+        \resumeItem{Achieved 99.5\% accuracy on OCT2017 with only 6.6M parameters, surpassing Swin-T (28M, 99.3\%) and ViT-B/16 (86M, 96.5\%); zero-shot generalization to two external datasets without fine-tuning (98.71\% on Retinal OCT C8; 96.37\% on OCTDL).}
+        \resumeItem{\textbf{Keywords:} Deep Learning, Optical Coherence Tomography, Multi-View Learning, Self-Distillation, Interpretable AI}
+      \resumeItemListEnd
+
+   \resumeProjectHeading
+      {\textbf{Reliability-Aware and Explainability-Driven Evaluation of GNNs}}{%
+        \parbox[t]{6.0cm}{\raggedleft \small  (CCNCPS 2026)}%
+      }
+      \resumeItemListStart
+        \resumeItem{\textit{Mubassir Javad Mujeeb, \textbf{Muhammed Basith}} -- Lincoln University College, Malaysia}
+        \resumeItem{Built a reliability-aware evaluation framework comparing GCN, GAT, and GraphSAGE on node classification and link prediction across Cora, CiteSeer, and PubMed datasets.}
+        \resumeItem{Scaled GNNExplainer analysis to 750 stratified nodes per dataset; GAT achieved the strongest confidence separation between correct and incorrect predictions (--19.8\% on Cora, p $<$ 0.001).}
+        \resumeItem{Ablation studies showed edge-based augmentation outperforms feature-based by +1.2\% accuracy; single-head GAT matches multi-head on homophilic graphs.}
+        \resumeItem{\textbf{Keywords:} Graph Neural Networks, Explainable AI, Node Classification, Model Calibration, Citation Networks}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Multimodal Foundation Models and IoT Ecosystems for Stroke Rehab}}{%
+        \parbox[t]{7.0cm}{\raggedleft \small IEEE WF-IoT 2026 (Special Session)}%
+      }
+      \resumeItemListStart
+        \resumeItem{\textit{Mubassir Javad Mujeeb, Muhammed Basith, Munawar Savad Mujeeb, Salif Bin Sakeer}}
+        \resumeItem{Synthesized the current landscape of AI-driven stroke gait rehabilitation and highlighted the potential of multimodal foundation models integrated with IoT ecosystems.}
+        \resumeItem{Proposed the NeuroSymbiotic Recovery Orchestrator (NSRO) framework as a forward-looking blueprint for symbiotic human-AI systems.}
+        \resumeItem{Emphasized how foundation models enable few-shot personalization, cross-modal reasoning, and closed-loop adaptation to bridge acute bedside monitoring and long-term home-based recovery.}
+        \resumeItem{\textbf{Keywords:} Stroke Rehabilitation, Foundation Models, Internet of Things, Multimodal AI, Gait Analysis, Personalized Healthcare, Closed-Loop Systems}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------ACADEMIC PROJECTS-----------
+\section{Academic Projects}
+
+  \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{Real-Time Emotion Detection System with Deep Learning} $|$ \textit{BSc Final Year Thesis}}{2023 -- 2024}
+      \resumeItemListStart
+        \resumeItem{Designed and deployed a Flask-based web application for real-time facial emotion detection, classifying eight emotions from live webcam feeds with per-prediction confidence scores.}
+        \resumeItem{Trained two CNN models: FER-2013 benchmark dataset (85\% accuracy, F1: 0.82) and a custom 29,000-image dataset at 96$\times$96 resolution (88\% accuracy, F1: 0.85); evaluated via ROC-AUC, log loss, and ECE.}
+        \resumeItem{Handled full pipeline from data preprocessing and model training to frontend (HTML/CSS/JS) and backend (Python/Flask) with dynamic camera switching and live training graph visualization.}
+        \resumeItem{\textbf{Technologies:} Python, TensorFlow, Keras, OpenCV, Flask, NumPy, Pandas, Scikit-learn, Matplotlib}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Comfort Clean HR Web Application} $|$ \textit{Academic Project -- BSc Computer Science}}{2023 -- 2024}
+      \resumeItemListStart
+        \resumeItem{Designed and built a full-stack, role-based HR management system tailored for a cleaning services company, replacing manual paper-based HR processes with a centralized digital platform.}
+        \resumeItem{Implemented a dual-portal architecture separating HR Admin and Employee access, with each portal surfacing only role-relevant features -- admins manage the workforce while employees self-serve their own records.}
+        \resumeItem{\textbf{Employee portal modules:} personal dashboard, profile management, clock in/out, attendance tracking, leave request submission, payroll and payslip download, real-time notifications, and password management.}
+        \resumeItem{\textbf{HR Admin portal modules:} workforce dashboard with Chart.js visualizations, employee and department management (add/edit/delete), attendance and leave approval workflows, payroll processing, notification broadcasting, and new employee registration.}
+        \resumeItem{Built an automated payroll engine that calculates salaries based on attendance records, approved leave, and configured allowances or deductions, with downloadable payslips generated per employee.}
+        \resumeItem{Implemented a three-layer security model: session-based login with a two-hour inactivity timeout, Two-Factor Authentication (2FA) via authenticator app, and network-based access control restricting logins to approved company networks or VPN.}
+        \resumeItem{Added Excel and PDF export for attendance and payroll reports using PhpSpreadsheet, supporting HR decision-making and compliance.}
+        \resumeItem{\textbf{Technologies:} PHP 7+, MySQL, HTML5, CSS3, JavaScript, Bootstrap, jQuery, Chart.js, PhpSpreadsheet, Apache (XAMPP)}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, JavaScript, PHP, HTML5, CSS3, SQL} \\
+     \textbf{Frameworks \& Libraries}{: Flask, TensorFlow, Keras, OpenCV, PyTorch, PyTorch Geometric, NumPy, Pandas, Scikit-learn, Matplotlib} \\
+     \textbf{Tools}{: Git, Google Maps, Visual Studio Code, PyCharm, Overleaf, Microsoft Office Suite (Excel, Word, PowerPoint)} \\
+     \textbf{Concepts}{: Deep Learning (CNN, GNN, Vision Transformers), Computer Vision, Explainable AI, Model Calibration, Medical Image Analysis, REST APIs} \\
+     \textbf{Languages Spoken}{: English (Fluent), Hindi (Fluent), Arabic (Conversational), Malayalam (Native)}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}

@@ -1,69 +1,294 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
+    <main>
+      <nav className="nav" aria-label="Primary navigation">
+        <a className="brand" href="#top" aria-label="Muhammed Basith home">
+          <span>MB</span>
+        </a>
+        <div className="nav-links">
+          <a href="#research">Research</a>
+          <a href="#cv">CV</a>
+          <a href="#about">Profile</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <section className="hero" id="top">
+        <div className="hero-copy">
+          <p className="eyebrow">Computer Vision · Biomedical AI · Research</p>
+          <h1>
+            Muhammed
+            <br />
+            <span>Basith.</span>
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
+          <p className="intro">
+            Aspiring PhD researcher developing intelligent, interpretable, and
+            clinically meaningful computer vision systems.
+          </p>
+          <div className="hero-actions">
+            <a className="button primary" href="#research">
+              Explore research <span>↗</span>
+            </a>
             <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+              className="button secondary"
+              href="mailto:muhammedbasithwork@gmail.com"
             >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+              Get in touch
+            </a>
+            <a className="button secondary" href="/Muhammed_Basith_CV.tex" download>
+              Download CV
+            </a>
+          </div>
+        </div>
+
+        <div className="orbit" aria-label="Research interests">
+          <div className="orbit-ring ring-one" />
+          <div className="orbit-ring ring-two" />
+          <div className="orbit-core">
+            <span>AI</span>
+          </div>
+          <span className="orbit-label label-one">Vision</span>
+          <span className="orbit-label label-two">Medical</span>
+          <span className="orbit-label label-three">Reliability</span>
+        </div>
+      </section>
+
+      <section className="section" id="research">
+        <div className="section-heading">
+          <p className="eyebrow">Selected work</p>
+          <h2>Research &amp; Publications</h2>
+        </div>
+
+        <div className="papers">
+          <article className="paper featured">
+            <div className="paper-number">01</div>
+            <div className="paper-content">
+              <div className="paper-tags">
+                <span>Medical Imaging</span>
+                <span>Computer Vision</span>
+              </div>
+              <h3>
+                SC-MSDNet: Spatial-consistent multi-view self-distillation for
+                retinal OCT classification
+              </h3>
+              <p>
+                A spatially consistent deep learning framework for robust retinal
+                OCT classification, achieving 99.5% accuracy on OCT2017 and
+                strong zero-shot generalization.
+              </p>
+              <div className="paper-meta">
+                <span>Computers in Biology and Medicine · 2026</span>
+                <a href="/papers/SC-MSDNet_Spatial-consistent_multi-view_self-distillation_for_retinal_OCT_classification.pdf" target="_blank" rel="noreferrer">
+                  Read paper <b>↗</b>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article className="paper">
+            <div className="paper-number">02</div>
+            <div className="paper-content">
+              <div className="paper-tags">
+                <span>Shape Analysis</span>
+                <span>Clinical CT</span>
+              </div>
+              <h3>
+                Spherical Tensor Harmonic Moments for Vertebral Surface
+                Descriptors
+              </h3>
+              <p>
+                Rotation-, scale-, and translation-invariant geometric descriptors
+                for vertebral morphology analysis in clinical CT.
+              </p>
+              <div className="paper-meta">
+                <span>Lin. University College · 2026</span>
+                <a href="/papers/Spherical_Tensor_Harmonic_Moments_for_Rotation.pdf" target="_blank" rel="noreferrer">
+                  Read paper <b>↗</b>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article className="paper">
+            <div className="paper-number">03</div>
+            <div className="paper-content">
+              <div className="paper-tags">
+                <span>Graph Learning</span>
+                <span>Explainability</span>
+              </div>
+              <h3>
+                Reliability-Aware and Explainability-Driven Evaluation of GNNs
+              </h3>
+              <p>
+                A comprehensive reliability framework for GCN, GAT, and GraphSAGE
+                covering confidence calibration and model interpretability.
+              </p>
+              <div className="paper-meta">
+                <span>Citation Network Study · 2026</span>
+                <a href="/papers/Reliability-Aware_and_Explainability-Driven.pdf" target="_blank" rel="noreferrer">
+                  Read paper <b>↗</b>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article className="paper">
+            <div className="paper-number">04</div>
+            <div className="paper-content">
+              <div className="paper-tags">
+                <span>Multimodal AI</span>
+                <span>IoT</span>
+              </div>
+              <h3>
+                Multimodal Foundation Models and IoT for Intelligent Gait Recovery
+              </h3>
+              <p>
+                A forward-looking framework for adaptive stroke rehabilitation,
+                bridging acute monitoring and long-term home-based recovery.
+              </p>
+              <div className="paper-meta">
+                <span>Biomedical Rehabilitation · 2026</span>
+                <a href="/papers/Multimodal_Foundation_Models_and_IoT.pdf" target="_blank" rel="noreferrer">
+                  Read paper <b>↗</b>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section className="cv-section" id="cv">
+        <div className="section-heading cv-heading">
+          <p className="eyebrow">Academic &amp; professional profile</p>
+          <h2>Curriculum Vitae</h2>
+        </div>
+
+        <div className="cv-grid">
+          <article className="cv-block">
+            <p className="cv-label">Education</p>
+            <div className="cv-entry">
+              <div>
+                <span>2022–2025</span>
+                <h3>BSc Computer Science</h3>
+                <p>Lincoln University College · Abu Dhabi, UAE</p>
+              </div>
+            </div>
+            <div className="cv-entry">
+              <div>
+                <span>Graduated 2022</span>
+                <h3>High School Certificate</h3>
+                <p>The Model Private School · Commerce Stream</p>
+              </div>
+            </div>
+          </article>
+
+          <article className="cv-block">
+            <p className="cv-label">Experience</p>
+            <div className="cv-entry">
+              <div>
+                <span>2024–2025</span>
+                <h3>Field Survey Officer — Team Lead</h3>
+                <p>Symmetry Research Consultants · Dubai Holdings</p>
+              </div>
+            </div>
+            <div className="cv-entry">
+              <div>
+                <span>2023–2024</span>
+                <h3>Field Survey Officer</h3>
+                <p>Symmetry Research Consultants · Abu Dhabi Municipality</p>
+              </div>
+            </div>
+            <div className="cv-entry">
+              <div>
+                <span>2023</span>
+                <h3>Billing &amp; Invoice Processing Assistant</h3>
+                <p>Elixir Group of Companies</p>
+              </div>
+            </div>
+          </article>
+
+          <article className="cv-block cv-projects">
+            <p className="cv-label">Academic projects</p>
+            <div className="cv-entry">
+              <div>
+                <span>2023–2024 · Final year thesis</span>
+                <h3>Real-Time Emotion Detection</h3>
+                <p>CNN-based facial emotion recognition with Flask, TensorFlow, OpenCV, and live webcam analysis.</p>
+              </div>
+            </div>
+            <div className="cv-entry">
+              <div>
+                <span>2023–2024 · Academic project</span>
+                <h3>Comfort Clean HR Web Application</h3>
+                <p>Full-stack role-based HR platform with attendance, payroll, leave workflows, 2FA, and reporting.</p>
+              </div>
+            </div>
+          </article>
+
+          <article className="cv-block cv-skills">
+            <p className="cv-label">Technical toolkit</p>
+            <div className="skill-cloud">
+              <span>Python</span>
+              <span>PyTorch</span>
+              <span>TensorFlow</span>
+              <span>Computer Vision</span>
+              <span>Medical Imaging</span>
+              <span>Graph Neural Networks</span>
+              <span>Explainable AI</span>
+              <span>OpenCV</span>
+              <span>Flask</span>
+              <span>PHP</span>
+              <span>SQL</span>
+              <span>Git</span>
+            </div>
+            <a className="cv-download" href="/Muhammed_Basith_CV.tex" download>
+              Download full CV <b>↓</b>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section className="profile" id="about">
+        <div className="profile-copy">
+          <p className="eyebrow">Research profile</p>
+          <h2>Where engineering meets clinical impact.</h2>
+          <p>
+            My work explores how computer vision, graph learning, and multimodal
+            foundation models can turn complex biomedical data into reliable,
+            interpretable, and human-centered clinical insights.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <div className="interest-list">
+          <div>
+            <span>01</span>
+            <h3>Medical Image Analysis</h3>
+          </div>
+          <div>
+            <span>02</span>
+            <h3>Trustworthy &amp; Explainable AI</h3>
+          </div>
+          <div>
+            <span>03</span>
+            <h3>Geometric Deep Learning</h3>
+          </div>
+          <div>
+            <span>04</span>
+            <h3>Multimodal Biomedical Systems</h3>
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <footer id="contact">
+        <p className="eyebrow">Open to research opportunities</p>
+        <h2>Let&apos;s advance meaningful AI together.</h2>
+        <a href="mailto:muhammedbasithwork@gmail.com">
+          muhammedbasithwork@gmail.com <span>↗</span>
+        </a>
+        <div className="footer-bottom">
+          <span>© 2026 Muhammed Basith</span>
+          <span>Computer Vision &amp; Biomedical AI</span>
+        </div>
+      </footer>
+    </main>
   );
 }
