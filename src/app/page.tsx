@@ -37,7 +37,7 @@ export default function Home() {
             >
               Get in touch
             </a>
-            <a className="button secondary" href={`${basePath}/Muhammed_Basith_CV.tex`} download>
+            <a className="button secondary" href={`${basePath}/Muhammed_Basith_CV.pdf`} download>
               Download CV
             </a>
           </div>
@@ -207,6 +207,12 @@ export default function Home() {
                 <p>Elixir Group of Companies</p>
               </div>
             </div>
+            <div className="cv-entry">
+              <div>
+                <h3>Sales Associate (Part-Time)</h3>
+                <p>THREADS · Abu Dhabi, UAE</p>
+              </div>
+            </div>
           </article>
 
           <article className="cv-block cv-projects">
@@ -242,10 +248,105 @@ export default function Home() {
               <span>PHP</span>
               <span>SQL</span>
               <span>Git</span>
+              <span>JavaScript</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Keras</span>
+              <span>PyTorch Geometric</span>
+              <span>NumPy</span>
+              <span>Pandas</span>
+              <span>Scikit-learn</span>
+              <span>Matplotlib</span>
+              <span>REST APIs</span>
+              <span>Model Calibration</span>
+              <span>Vision Transformers</span>
             </div>
-            <a className="cv-download" href={`${basePath}/Muhammed_Basith_CV.tex`} download>
+            <p className="cv-label cv-sub-label">Languages</p>
+            <p className="cv-languages">
+              English (Fluent) · Hindi (Fluent) · Arabic (Conversational) ·
+              Malayalam (Native)
+            </p>
+            <a className="cv-download" href={`${basePath}/Muhammed_Basith_CV.pdf`} download>
               Download full CV <b>↓</b>
             </a>
+          </article>
+
+          <article className="cv-block cv-publications">
+            <p className="cv-label">Publications &amp; research</p>
+            <ol className="publication-list">
+              <li>
+                <strong>SC-MSDNet: Spatial-consistent multi-view self-distillation for retinal OCT classification.</strong>{" "}
+                Mubassir Javad Mujeeb, Muhammed Basith, et al. (2026).
+                <em> Computers in Biology and Medicine (Q1).</em>{" "}
+                DOI: 10.1016/j.compbiomed.2026.003896.
+              </li>
+              <li>
+                <strong>Multimodal Foundation Models and IoT Ecosystems for Personalized, Intelligent Gait Recovery in Stroke Rehabilitation.</strong>{" "}
+                Mubassir Javad Mujeeb, Muhammed Basith, Munawar Savad Mujeeb,
+                Salif Bin Sakeer (2026). Proceedings of IEEE WF-IoT.
+              </li>
+              <li>
+                <strong>Spherical Tensor Harmonic Moments for Rotation- and Scale-Invariant Vertebral Surface Descriptors in Clinical CT.</strong>{" "}
+                Mubassir Javad Mujeeb, Muhammed Basith (2026). Accepted to
+                ITT-2026 (35% acceptance rate).
+              </li>
+              <li>
+                <strong>Dual-System Neuroeconomics of Intertemporal Health–Sustainability Trade-offs.</strong>{" "}
+                Piotr Kalinowski, Muhammed Basith, Mubassir Javad Mujeeb
+                (2026). Accepted to IEEE ICISAS 2026; collaborative work with
+                the University of Warwick team.
+              </li>
+              <li>
+                <strong>RF-EMN: A Lightweight Retinal Flow-Enhanced Manifold Network for Efficient OCT Image Classification.</strong>{" "}
+                Mubassir Javad Mujeeb, Munawar Savad, Muhammed Basith (2026).
+                Accepted to the 4th IEEE DMIHER International Conference on
+                Artificial Intelligence in Healthcare, Education and Industry.
+              </li>
+              <li>
+                <strong>LEDN: Lesion Ecosystem Dynamics Network with Pathology Ecosystem Complexity Index for Interpretable Retinal OCT Image Classification.</strong>{" "}
+                Mubassir Javad Mujeeb, Muhammed Basith (2026). Preprint.
+              </li>
+              <li>
+                <strong>Reliability-Aware &amp; Explainability-Driven Evaluation of Graph Neural Networks on Citation Networks.</strong>{" "}
+                Mubassir Javad Mujeeb, Muhammed Basith (2026). Proceedings of
+                IEEE CCNCPS 2026 (32.1% acceptance rate).
+              </li>
+            </ol>
+          </article>
+
+          <article className="cv-block">
+            <p className="cv-label">Memberships &amp; service</p>
+            <div className="cv-entry">
+              <div>
+                <span>2026–Present</span>
+                <h3>IEEE Member</h3>
+                <p>Institute of Electrical and Electronics Engineers</p>
+              </div>
+            </div>
+            <div className="cv-entry">
+              <div>
+                <span>2026</span>
+                <h3>Peer Reviewer</h3>
+                <p>IEEE DELCON · Reviewed 2 papers</p>
+              </div>
+            </div>
+            <div className="cv-entry">
+              <div>
+                <h3>Community Service Volunteer</h3>
+                <p>Abu Dhabi, UAE</p>
+              </div>
+            </div>
+          </article>
+
+          <article className="cv-block">
+            <p className="cv-label">Certifications</p>
+            <ul className="cv-certifications">
+              <li>AI &amp; Digital Forensics Summer School — Khalifa University × Google.org (2025)</li>
+              <li>AI/ML in Space Biology Training — NASA Ames Research Center (2025)</li>
+              <li>Prompt Engineering — Dubai Future Foundation (2025)</li>
+              <li>ChatGPT in Smart Learning — Hamdan Bin Mohammed Smart University (2025)</li>
+              <li>1 Million Prompters Program — Dubai Centre for AI (2025)</li>
+            </ul>
           </article>
         </div>
       </section>

@@ -195,6 +195,39 @@ a {
   letter-spacing: 0.14em;
 }
 
+.cv-sub-label {
+  margin-top: 26px;
+}
+
+.cv-languages {
+  margin: 0;
+  color: #626760;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.cv-publications {
+  grid-column: 1 / -1;
+}
+
+.publication-list,
+.cv-certifications {
+  margin: 0;
+  padding-left: 22px;
+  color: #626760;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.publication-list li,
+.cv-certifications li {
+  padding: 0 0 12px 5px;
+}
+
+.publication-list strong {
+  color: var(--ink);
+}
+
 .cv-entry {
   display: grid;
   grid-template-columns: 1fr;
@@ -333,7 +366,7 @@ a {
 
 .label-one {
   top: 19%;
-  left: 5%;
+  left: 18%;
 }
 
 .label-two {
