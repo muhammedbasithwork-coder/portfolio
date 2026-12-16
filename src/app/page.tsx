@@ -17,19 +17,22 @@ export default function Home() {
 
       <section className="hero" id="top">
         <div className="hero-copy">
-          <p className="eyebrow">Computer Vision · Biomedical AI · Research</p>
+          <p className="eyebrow hero-eyebrow">
+            <span className="status-dot" />
+            Computer Vision · Biomedical AI · Research
+          </p>
           <h1>
             Muhammed
             <br />
-            <span>Basith.</span>
+            <span className="hero-last-name">Basith.</span>
           </h1>
           <p className="intro">
-            Aspiring PhD researcher developing intelligent, interpretable, and
-            clinically meaningful computer vision systems.
+            I build intelligent, interpretable computer vision systems for
+            biomedical problems — making complex data useful to people.
           </p>
           <div className="hero-actions">
             <a className="button primary" href="#research">
-              Explore research <span>↗</span>
+              Explore my work <span>↓</span>
             </a>
             <a
               className="button secondary"
@@ -41,24 +44,40 @@ export default function Home() {
               Download CV
             </a>
           </div>
+          <div className="hero-caption">
+            <span>Researcher in the making</span>
+            <span>Abu Dhabi · Kerala · Everywhere</span>
+          </div>
         </div>
 
-        <div className="orbit" aria-label="Research interests">
-          <div className="orbit-ring ring-one" />
-          <div className="orbit-ring ring-two" />
-          <div className="orbit-core">
-            <span>AI</span>
+        <div className="hero-visual" aria-label="Abstract retinal scan artwork">
+          <div className="visual-index">FIELD NOTE / 001</div>
+          <div className="scan-frame">
+            <div className="scan-grid" />
+            <div className="retina">
+              <span className="retina-core" />
+              <span className="retina-vessel vessel-one" />
+              <span className="retina-vessel vessel-two" />
+              <span className="retina-vessel vessel-three" />
+              <span className="retina-vessel vessel-four" />
+              <span className="retina-vessel vessel-five" />
+              <span className="retina-vessel vessel-six" />
+              <span className="retina-pulse" />
+            </div>
+            <span className="scan-coordinate coordinate-one">24° 27&apos; N</span>
+            <span className="scan-coordinate coordinate-two">AI / HUMAN</span>
           </div>
-          <span className="orbit-label label-one">Vision</span>
-          <span className="orbit-label label-two">Medical</span>
-          <span className="orbit-label label-three">Reliability</span>
+          <div className="visual-caption">
+            <span>Seeing patterns.</span>
+            <span>Finding meaning.</span>
+          </div>
         </div>
       </section>
 
-      <section className="section" id="research">
+      <section className="section scene-research" id="research">
         <div className="section-heading">
           <p className="eyebrow">Selected work</p>
-          <h2>Research &amp; Publications</h2>
+          <h2>Questions worth<br />looking closer at.</h2>
         </div>
 
         <div className="papers">
@@ -156,10 +175,65 @@ export default function Home() {
               </div>
             </div>
           </article>
+
+          <article className="paper paper-new">
+            <div className="paper-number">05</div>
+            <div className="paper-content">
+              <div className="paper-tags">
+                <span>Retinal OCT</span>
+                <span>Lightweight AI</span>
+              </div>
+              <h3>
+                RF-EMN: A Lightweight Retinal Flow-Enhanced Manifold Network
+                for Efficient OCT Image Classification
+              </h3>
+              <p>
+                A compact OCT classifier combines learnable retinal
+                enhancement, inter-layer feature flow, attention, and manifold
+                learning. It reports 97.26% accuracy with 4.47M parameters,
+                plus zero-shot evaluation on external datasets.
+              </p>
+              <div className="paper-meta">
+                <span>4th IEEE DMIHER International Conference · 2026</span>
+                <span className="paper-status">PDF not attached</span>
+              </div>
+            </div>
+          </article>
+
+          <article className="paper paper-new">
+            <div className="paper-number">06</div>
+            <div className="paper-content">
+              <div className="paper-tags">
+                <span>Neuroeconomics</span>
+                <span>Public Health</span>
+                <span>UAE</span>
+              </div>
+              <h3>
+                Dual-System Neuroeconomics of Intertemporal Health–Sustainability
+                Trade-offs
+              </h3>
+              <p>
+                A formal framework connects present-biased health and
+                sustainability choices through shared cognitive control, and
+                derives a threshold for when coordinated interventions can
+                outperform separate policies.
+              </p>
+              <div className="paper-meta">
+                <span>Public-health policy framework · 2026</span>
+                <a
+                  href={`${basePath}/papers/Dual-System_Neuroeconomics_of_Intertemporal.pdf`}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Read paper <b>↗</b>
+                </a>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
 
-      <section className="cv-section" id="cv">
+      <section className="cv-section scene-cv" id="cv">
         <div className="section-heading cv-heading">
           <p className="eyebrow">Academic &amp; professional profile</p>
           <h2>Curriculum Vitae</h2>
