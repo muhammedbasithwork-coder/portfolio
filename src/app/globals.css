@@ -356,16 +356,25 @@ a:focus-visible {
   left: 50%;
   width: 46%;
   height: 1px;
-  background: linear-gradient(90deg, rgba(255, 172, 132, 0.9), transparent);
+  background: linear-gradient(
+    90deg,
+    rgba(255, 172, 132, 0.12),
+    rgba(255, 172, 132, 0.55) 20%,
+    #ffd2a3 26%,
+    rgba(255, 172, 132, 0.12) 42%,
+    transparent 58%
+  );
+  background-size: 220% 100%;
+  animation: vessel-flow 3.2s ease-in-out infinite;
   transform-origin: left;
 }
 
 .vessel-one { transform: rotate(-23deg); }
-.vessel-two { transform: rotate(31deg) scaleX(0.82); }
-.vessel-three { transform: rotate(76deg) scaleX(0.68); }
-.vessel-four { transform: rotate(141deg) scaleX(0.78); }
-.vessel-five { transform: rotate(198deg) scaleX(0.64); }
-.vessel-six { transform: rotate(245deg) scaleX(0.8); }
+.vessel-two { transform: rotate(31deg) scaleX(0.82); animation-delay: -0.5s; }
+.vessel-three { transform: rotate(76deg) scaleX(0.68); animation-delay: -1s; }
+.vessel-four { transform: rotate(141deg) scaleX(0.78); animation-delay: -1.5s; }
+.vessel-five { transform: rotate(198deg) scaleX(0.64); animation-delay: -2s; }
+.vessel-six { transform: rotate(245deg) scaleX(0.8); animation-delay: -2.5s; }
 
 .retina-pulse {
   position: absolute;
@@ -373,6 +382,20 @@ a:focus-visible {
   border: 1px solid rgba(255, 118, 94, 0.75);
   border-radius: 50%;
   animation: pulse-ring 3.4s ease-out infinite;
+}
+
+.retina-pulse::before,
+.retina-pulse::after {
+  position: absolute;
+  inset: -1px;
+  border: inherit;
+  border-radius: inherit;
+  content: "";
+  animation: pulse-ring 3.4s ease-out infinite;
+}
+
+.retina-pulse::after {
+  animation-delay: 1.7s;
 }
 
 .scan-coordinate {
@@ -798,6 +821,11 @@ footer > a {
 
 @keyframes retina-drift {
   to { transform: rotate(360deg); }
+}
+
+@keyframes vessel-flow {
+  from { background-position: -100% 0; }
+  to { background-position: 100% 0; }
 }
 
 @keyframes pulse-ring {

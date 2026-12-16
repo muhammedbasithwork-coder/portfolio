@@ -50,7 +50,10 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="hero-visual" aria-label="Abstract retinal scan artwork">
+        <div
+          className="hero-visual"
+          aria-label="Animated retinal-flow and dual-system research visualization"
+        >
           <div className="visual-index">FIELD NOTE / 001</div>
           <div className="scan-frame">
             <div className="scan-grid" />
@@ -195,7 +198,13 @@ export default function Home() {
               </p>
               <div className="paper-meta">
                 <span>4th IEEE DMIHER International Conference · 2026</span>
-                <span className="paper-status">PDF not attached</span>
+                <a
+                  href={`${basePath}/papers/RF-EMN A Lightweight Retinal Flow-Enhanced.pdf`}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Read paper <b>↗</b>
+                </a>
               </div>
             </div>
           </article>
@@ -219,7 +228,10 @@ export default function Home() {
                 outperform separate policies.
               </p>
               <div className="paper-meta">
-                <span>Public-health policy framework · 2026</span>
+                <span>
+                  Accepted to IEEE ICISAS 2026 · University of Warwick
+                  collaboration
+                </span>
                 <a
                   href={`${basePath}/papers/Dual-System_Neuroeconomics_of_Intertemporal.pdf`}
                   target="_blank"
